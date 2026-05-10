@@ -6,20 +6,25 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "catboost>=1.2.10",
+    "fastapi>=0.136.1",
     "feature-engine>=1.9.4",
     "ipykernel>=7.2.0",
+    "joblib>=1.5.3",
     "jupyter>=1.1.1",
     "lightgbm>=4.6.0",
     "matplotlib>=3.10.8",
+    "numpy>=2.4.2",
     "openpyxl>=3.1.5",
     "optuna>=4.8.0",
     "optuna-integration[lightgbm,xgboost]>=4.8.0",
     "pandas>=3.0.0",
+    "python-multipart>=0.0.28",
     "scikit-learn>=1.8.0",
     "seaborn>=0.13.2",
     "sentence-transformers>=5.2.3",
     "skrub>=0.7.1",
     "tabicl>=2.0.3",
+    "uvicorn>=0.46.0",
     "xgboost>=3.2.0",
 ]
 
